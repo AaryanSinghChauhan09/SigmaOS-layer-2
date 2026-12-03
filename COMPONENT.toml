@@ -10,3 +10,9 @@ description = "SigmaOS sigmaos-layer-2 component"
 category = "sigmaos"
 branch = "master"
 docs = "github-wiki"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-layer-7"
+date = "2026-12-04"
+note = "Generated duplicate of SigmaOS-layer-7 (identical implementation modulo numbering); repo archived (reversible via unarchive)."
