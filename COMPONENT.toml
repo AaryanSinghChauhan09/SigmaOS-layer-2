@@ -4,15 +4,10 @@ kind = "component"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 id = "sigmaos-layer-2"
-description = "SigmaOS sigmaos-layer-2 component"
+description = "OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding"
 
 [component.metadata]
 category = "sigmaos"
 branch = "master"
 docs = "github-wiki"
 
-[consolidation]
-status = "consolidated"
-into = "SigmaOS-layer-7"
-date = "2026-12-04"
-note = "Generated duplicate of SigmaOS-layer-7 (identical implementation modulo numbering); repo archived (reversible via unarchive)."
