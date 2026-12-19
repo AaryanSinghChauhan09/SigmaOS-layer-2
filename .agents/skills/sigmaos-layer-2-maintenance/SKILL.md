@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-2-maintenance
-description: Maintain SigmaOS-layer-2 (sigmaos): OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding
+description: "Maintain SigmaOS-layer-2 (sigmaos): OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding"
 ---
 
 # SigmaOS-layer-2 Maintenance & Parity Skill
