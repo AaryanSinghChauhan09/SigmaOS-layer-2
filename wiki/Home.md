@@ -1,6 +1,6 @@
 # SigmaOS-layer-2
 
-SigmaOS sigmaos-layer-2 component
+OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding.
 
 ## Overview
 
