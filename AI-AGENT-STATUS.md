@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-layer-2
 - **Description:** OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding
-- **Implementation:** Rust crate — 2 source file(s), ~321 LOC
+- **Implementation:** Rust — 2 source file(s), ~321 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
