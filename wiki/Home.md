@@ -4,7 +4,7 @@ OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN 
 
 ## Overview
 
-`SigmaOS-layer-2` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-layer-2` — OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
