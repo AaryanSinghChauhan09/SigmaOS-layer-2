@@ -3,7 +3,7 @@ name = "SigmaOS-layer-2"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS layer-2 component"
+description = "OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding"
 
 [lib]
 name = "layer_2"
