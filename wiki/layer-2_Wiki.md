@@ -6,7 +6,7 @@ OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN 
 
 SigmaOS-layer-2 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-2`, `sigmaos-layer-2`
 
 **Depends on:** (none)
 
