@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-layer-2` code, tests, manifests, or d
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "layer-2", "sigmaos-layer-2" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
