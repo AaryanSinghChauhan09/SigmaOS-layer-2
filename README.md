@@ -2,9 +2,9 @@
 
 - **Description:** OSI layer 2 (data link): Ethernet II frame codec — MAC addresses, 802.1Q VLAN tags, EtherType, wire padding
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~321 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `layer-2`, `sigmaos-layer-2`
 
 ## Quick start
