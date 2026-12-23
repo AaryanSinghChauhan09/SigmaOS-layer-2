@@ -5,6 +5,7 @@
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~321 non-empty LOC
 - **Tests:** none detected
+- **Provides:** `layer-2`, `sigmaos-layer-2`
 
 ## Quick start
 
